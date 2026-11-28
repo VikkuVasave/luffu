@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-slide: slide 20s linear infinite;
+
+  @keyframes slide {
+    to {
+      transform: translateX(-100%);
+    }
+  }
+}
